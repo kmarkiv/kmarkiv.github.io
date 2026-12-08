@@ -4,8 +4,8 @@ permalink: /llms.txt
 ---
 # Vikram Kamath Cannanure
 
-> Postdoctoral fellow at Saarland University, Saarbrücken, Germany, and KCRC Fellow
-> at the Kigali Collaborative Research Centre, Carnegie Mellon University Africa.
+> Postdoctoral fellow at Saarland University, Saarbrücken, Germany, and Research Fellow
+> at the Kigali Collaborative Research Centre (KCRC), Carnegie Mellon University Africa.
 > Studies AI and Society: how AI shapes learning, access to information, and
 > participation in everyday life. Designs Thoughtful AI, low-cost systems built
 > with communities, often using large language models (LLMs), for education,
@@ -19,7 +19,7 @@ Full records with abstracts for every selected paper: https://kmarkiv.com/llms-f
 ## Identity
 
 - Name: Vikram Kamath Cannanure. Also published as "Vikram Cannanure" and "Vikram Kamath".
-- Position: Postdoctoral Fellow, Saarland Informatics Campus, Saarland University, advised by Prof. Ingmar Weber. KCRC Fellow, Kigali Collaborative Research Centre.
+- Position: Postdoctoral Fellow, Saarland Informatics Campus, Saarland University, advised by Prof. Ingmar Weber. Research Fellow, Kigali Collaborative Research Centre (KCRC).
 - PhD: Human-Computer Interaction, Carnegie Mellon University, 2023, advised by Prof. Amy Ogan and Prof. Tim Brown.
 - ORCID: https://orcid.org/0000-0002-0944-7074
 - Google Scholar: https://scholar.google.com/citations?user=HVuuUzwAAAAJ (author id HVuuUzwAAAAJ)
